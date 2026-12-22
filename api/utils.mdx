@@ -130,7 +130,7 @@ formatter.print_markdown(
 
 ##### print_streaming_panel
 
-Display real-time streaming response with live updates.
+Display real-time streaming response with live updates. If the stream raises an exception, the formatter displays the error in the panel and then re-raises it. The call does not return a partial response.
 
 ```python
 response = formatter.print_streaming_panel(
